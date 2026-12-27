@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Restaurant DSA System</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Smart Restaurant Management</h1>
+  <p>Data Structures and Algorithms Visualizer</p>
+</header>
+
+<nav>
+  <a href="#dashboard">Dashboard</a>
+  <a href="#orders">Orders</a>
+  <a href="#searching">Searching</a>
+  <a href="#sorting">Sorting</a>
+  <a href="#analysis">Analysis</a>
+</nav>
+
+<main>
+  <section id="dashboard" class="panel">
+    <h2>Dashboard</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Total Orders</h3>
+        <p id="totalOrders">4</p>
+      </div>
+      <div class="card">
+        <h3>Completed Orders</h3>
+        <p id="completedOrders">1</p>
+      </div>
+      <div class="card">
+        <h3>Pending Orders</h3>
+        <p id="pendingOrders">3</p>
+      </div>
+    </div>
+    <p>Manage restaurant orders and explore six DSA algorithms.</p>
+  </section>
+
+  <section id="orders" class="panel">
+    <h2>Restaurant Orders</h2>
+
+    <form id="orderForm">
+      <input id="foodName" type="text" placeholder="Food name" required>
+      <input id="foodPrice" type="number" placeholder="Price (Rs)" min="1" required>
+      <input id="foodTime" type="number" placeholder="Preparation time (min)" min="1" required>
+      <button type="submit">Add Order</button>
+    </form>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Food</th>
+            <th>Price</th>
+            <th>Time</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="orderTable"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="searching" class="panel">
+    <h2>Searching Algorithms</h2>
+    <p>Enter an order ID to search.</p>
+    <input id="searchId" type="number" placeholder="Example: 101">
+    <button id="linearBtn">Linear Search</button>
+    <button id="binaryBtn">Binary Search</button>
+    <p id="searchResult">Search result will appear here.</p>
+    <p class="hint">Binary Search automatically sorts the order IDs first.</p>
+  </section>
+
+  <section id="sorting" class="panel">
+    <h2>Sorting Algorithms Visualizer</h2>
+    <p>Enter numbers separated by commas (maximum 12 numbers).</p>
+    <input id="customData" type="text" value="50,20,70,10,40">
+    <button id="loadData">Load Data</button>
+
+    <p id="dataMessage">Current data: 50, 20, 70, 10, 40</p>
+
+    <div class="buttons">
+      <button data-sort="bubble">Bubble Sort</button>
+      <button data-sort="selection">Selection Sort</button>
+      <button data-sort="merge">Merge Sort</button>
+      <button data-sort="quick">Quick Sort</button>
+    </div>
+
+    <div id="sortChart" class="chart"></div>
+    <p id="sortMessage">Choose a sorting algorithm.</p>
+    <p id="complexity">Time and space complexity will appear here.</p>
+
+    <div class="cards stats">
+      <div class="card">
+        <h3>Comparisons</h3>
+        <p id="comparisons">0</p>
+      </div>
+      <div class="card">
+        <h3>Swaps / Moves</h3>
+        <p id="swaps">0</p>
+      </div>
+      <div class="card">
+        <h3>Steps</h3>
+        <p id="steps">0</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" class="panel">
+    <h2>Performance Analysis</h2>
+    <p>Comparison of algorithm time complexities.</p>
+    <div id="analysisChart" class="analysis-chart"></div>
+    <p class="hint">Bars show relative time complexity, not actual execution time.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Smart Restaurant DSA Project | University of Layyah</p>
+</footer>
+
+</body>
+</html>
